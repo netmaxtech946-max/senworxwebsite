@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SENWORX | Enterprise Industrial IoT \u0026 Industry 4.0 Platform",
+  "description": "High-performance smart factory solutions, AI predictive maintenance, machine monitoring, SCADA automation, and machine vision inspection systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
